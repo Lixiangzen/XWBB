@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+
+# PyInstaller build output
+build/
+dist/
+*.exe
+*.manifest
+
+# 本地构建环境（Python 3.7，约 60 MB，绝不提交）
+.buildenv/
+
+# 本地备份与上传暂存
+backup/
+upload/
+
+# Startup image assets: 可能含第三方版权素材，使用者自行准备
+Banner.png
+Banner0*.png
+*.webp
+*.tmp
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

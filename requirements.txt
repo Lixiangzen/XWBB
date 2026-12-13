@@ -1,0 +1,6 @@
+# 运行源码不需要任何第三方包（tkinter 属于 Python 标准库）。
+# 这里的依赖只用于打包 exe。
+#
+# 重要：锁定 5.13.2 而不是 >=6.0 —— PyInstaller 6.x 已移除 Windows 7 支持。
+# 打包还需 Python 3.7（3.9+ 的官方安装包已不支持 Win7），详见 README「打包成 exe」。
+pyinstaller==5.13.2; python_version < "3.13"

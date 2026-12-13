@@ -1,0 +1,40 @@
+# PyInstaller 版本资源文件（Windows 专用）
+# 打包时通过 --version-file 传入，让 exe 的「属性 → 详细信息」不再是空白，
+# 至少能看到开发者、产品名和版本号，减少被当成来源不明程序的感觉。
+#
+# 注意：版本信息只是「自我介绍」，并不等于数字签名，无法绕过 SmartScreen /
+# 智能应用控制的校验。真正的签名需要购买代码签名证书。
+
+VSVersionInfo(
+  ffi=FixedFileInfo(
+    filevers=(1, 0, 0, 0),
+    prodvers=(1, 0, 0, 0),
+    mask=0x3f,
+    flags=0x0,
+    OS=0x40004,
+    fileType=0x1,
+    subtype=0x0,
+    date=(0, 0),
+  ),
+  kids=[
+    StringFileInfo(
+      [
+        StringTable(
+          '080404B0',
+          [
+            StringStruct('CompanyName', 'KQSM'),
+            StringStruct('FileDescription', '希沃白板启动图替换工具'),
+            StringStruct('FileVersion', '1.0.0.0'),
+            StringStruct('InternalName', 'xwo-banner-tool'),
+            StringStruct('LegalCopyright', 'Copyright (C) 2026 KQSM. GPL-3.0'),
+            StringStruct('OriginalFilename', '希沃启动图替换工具.exe'),
+            StringStruct('ProductName', '希沃白板启动图替换工具'),
+            StringStruct('ProductVersion', '1.0.0.0'),
+            StringStruct('Comments', 'EasiNote5 启动闪屏替换工具，兼容 Windows 7 SP1 及以上'),
+          ],
+        )
+      ]
+    ),
+    VarFileInfo([VarStruct('Translation', [2052, 1200])]),
+  ],
+)
